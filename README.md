@@ -4,7 +4,7 @@ A Java desktop application for managing clients and tracking license renewals. A
 
 A personal portfolio rebuild inspired by a client-registration and renewal-notification application I worked on during my Java internship. This repository contains a new implementation with fictional demo data, not the original employer's code or records.
 
-![License Desk desktop interface](docs/screenshot.png)
+![License Desk desktop interface](docs/home-page.png)
 
 ## Features
 
